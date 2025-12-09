@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="600" height="600" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Male avatar wearing glasses">
+  <defs>
+    <linearGradient id="hair" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#3a3f44"/>
+      <stop offset="100%" stop-color="#2a2f34"/>
+    </linearGradient>
+  </defs>
+  <!-- background circle -->
+  <rect width="100%" height="100%" fill="transparent"/>
+
+  <!-- head -->
+  <circle cx="300" cy="260" r="140" fill="#f5d6b4"/>
+
+  <!-- hair: formal side-part -->
+  <path d="M180 200 C200 140 260 110 320 110 C380 110 430 150 430 200 C430 170 390 140 320 140 C250 140 220 170 200 200 Z" fill="url(#hair)"/>
+  <!-- subtle part line -->
+  <path d="M305 115 C300 150 295 160 285 170" stroke="#1f2226" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- ears -->
+  <circle cx="170" cy="260" r="18" fill="#f5d6b4"/>
+  <circle cx="430" cy="260" r="18" fill="#f5d6b4"/>
+
+  <!-- glasses frame -->
+  <rect x="210" y="235" width="75" height="40" rx="8" ry="8" fill="#222"/>
+  <rect x="315" y="235" width="75" height="40" rx="8" ry="8" fill="#222"/>
+  <!-- bridge -->
+  <rect x="285" y="250" width="30" height="8" rx="3" ry="3" fill="#222"/>
+  <!-- glass lenses (slight transparency) -->
+  <rect x="218" y="242" width="63" height="28" rx="6" ry="6" fill="#ffffff" opacity="0.08"/>
+  <rect x="323" y="242" width="63" height="28" rx="6" ry="6" fill="#ffffff" opacity="0.08"/>
+
+  <!-- eyes (behind glasses) -->
+  <circle cx="245" cy="252" r="4" fill="#2b2b2b"/>
+  <circle cx="350" cy="252" r="4" fill="#2b2b2b"/>
+
+  <!-- nose -->
+  <path d="M300 265 q0 20  -8 28" stroke="#d7a27a" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- mouth -->
+  <path d="M270 310 q30 20 60 0" stroke="#a85" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- neck -->
+  <rect x="260" y="380" width="80" height="60" rx="20" fill="#f5d6b4"/>
+
+  <!-- blazer (formal student) -->
+  <path d="M160 440 C220 400 380 400 440 440 L440 560 L160 560 Z" fill="#14213d"/>
+  <!-- left lapel -->
+  <path d="M260 420 L300 480 L300 420 Z" fill="#0f1724"/>
+  <!-- right lapel -->
+  <path d="M300 420 L300 480 L340 420 Z" fill="#0f1724"/>
+  <!-- white shirt collar (left) -->
+  <path d="M260 400 L300 430 L300 420 L260 420 Z" fill="#ffffff"/>
+  <!-- white shirt collar (right) -->
+  <path d="M340 400 L300 430 L300 420 L340 420 Z" fill="#ffffff"/>
+  <!-- tie knot -->
+  <path d="M292 425 L308 425 L300 440 Z" fill="#b91c1c"/>
+  <!-- tie body -->
+  <path d="M296 440 L304 440 L300 500 Z" fill="#b91c1c"/>
+  <!-- blazer pocket -->
+  <rect x="360" y="470" width="38" height="20" rx="4" fill="#0b1220"/>
+
+</svg>
